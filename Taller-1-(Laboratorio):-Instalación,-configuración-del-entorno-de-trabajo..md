@@ -5,7 +5,7 @@
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 10 20 49 p  m" src="https://user-images.githubusercontent.com/115668612/196016398-a2cb4db3-2f4d-42ca-99d6-49a0f2a96641.png">
 
 
-1.2: Como segundo paso dar click en el recuadro verde que dice " Descargar Java" y al hacer esto te dirijes al apartado de descargas que en mi caso se encuentra en la pestaña llamada "Finder".
+1.2: Como segundo paso dar click en el recuadro verde que dice " Descargar Java" y al hacer esto te diriges al apartado de descargas que en mi caso se encuentra en la pestaña llamada "Finder".
 
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 10 39 59 p  m" src="https://user-images.githubusercontent.com/115668612/196016803-294ae049-1b16-48f9-87de-c7e6479d29d8.png">
 
@@ -27,7 +27,7 @@
 
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 11 09 34 p  m" src="https://user-images.githubusercontent.com/115668612/196017943-b44660b5-6055-4a1f-acb2-27d5713c70c3.png">
 
-2.2: En este apartado se aprecian varios link de descarga que estan dirigidos a diferentes sistemas operativos por lo que debemos elegir el que corresponda, en mi caso voy a entrar en el adecuado para MAC OS.
+2.2: En este apartado se aprecian varios link de descarga que estan dirigidos a diferentes sistemas operativos por lo que debemos elegir el que corresponda, en mi caso voy a entrar en el adecuado para macOS.
 
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 11 36 15 p  m" src="https://user-images.githubusercontent.com/115668612/196018374-980bd92d-572e-429d-affd-73a1d3c6f489.png">
 
@@ -46,5 +46,9 @@
 3.1: Como primer paso vamos a la página oficial de Python.
 
 <img width="1440" alt="Captura de Pantalla 2022-10-16 a la(s) 12 05 46 a  m" src="https://user-images.githubusercontent.com/115668612/196019072-f0cdca9a-abf1-4171-a7fc-113a86915990.png">
+
+3.2: Al estar en la página inicial de Python, pasamos el cursor del mouse por el recuadro que dice "Download" y escogemos el sistema operativo que corresponda.
+
+<img width="1440" alt="Captura de Pantalla 2022-10-16 a la(s) 12 13 52 a  m" src="https://user-images.githubusercontent.com/115668612/196019280-5328f08b-cb26-467d-89b3-ecbf130485db.png">
 
 
