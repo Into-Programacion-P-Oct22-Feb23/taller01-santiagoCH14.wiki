@@ -19,6 +19,8 @@
 
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 10 46 39 p  m" src="https://user-images.githubusercontent.com/115668612/196016951-e6346754-9762-4ca5-a86a-445c9575eeee.png">
 
+1.5: Listo ya tienes Java.
+
 2. _**NetBeans**_
 
 2.1: De la misma manera debemos dirigirnos a la página oficial de NetBeans, en este apartado encontraremos varias opciones de descarga pero vamos a elegir la primera.
@@ -37,7 +39,12 @@
 
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 11 50 29 p  m" src="https://user-images.githubusercontent.com/115668612/196018697-1904fb9b-aa61-4278-95fb-44b72e6fa1ba.png">
 
+2.5: Listo ya tienes NetBeans.
+
 3. **_PYTHON_**
 
+3.1: Como primer paso vamos a la página oficial de Python.
+
+<img width="1440" alt="Captura de Pantalla 2022-10-16 a la(s) 12 05 46 a  m" src="https://user-images.githubusercontent.com/115668612/196019072-f0cdca9a-abf1-4171-a7fc-113a86915990.png">
 
 
