@@ -32,3 +32,12 @@
 2.3: Al hacer esto nuevamente aparecerán varios links, a lo que seleccionaremos el primero que se aprecie, al hacer esto iniciara la descarga correspondiente.
 
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 11 43 42 p  m" src="https://user-images.githubusercontent.com/115668612/196018510-d4f66242-e499-49e5-ab3a-76c661eb9a74.png">
+
+2.4: De la misma forma que en la explicación anterior, nos dirigimos a descargas y procedemos con la instalación, al hacer esto aparecerán varias opciones como: aceptar la licencia, destino de la aplicación, etc. Al momento de aceptar todo lo que te muestre en pantalla iniciara el proceso de instalación.
+
+<img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 11 50 29 p  m" src="https://user-images.githubusercontent.com/115668612/196018697-1904fb9b-aa61-4278-95fb-44b72e6fa1ba.png">
+
+3. **_PYTHON_**
+
+
+
