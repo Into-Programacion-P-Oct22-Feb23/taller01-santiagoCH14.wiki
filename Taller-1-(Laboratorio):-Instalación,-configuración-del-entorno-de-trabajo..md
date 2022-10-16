@@ -1,4 +1,4 @@
-_**1. JAVA**_
+1. _**JAVA**_
 
 1.1: Como primer paso debemos ingresar a la página oficial de Java para iniciar el proceso de instalación.
 
@@ -19,5 +19,14 @@ _**1. JAVA**_
 
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 10 46 39 p  m" src="https://user-images.githubusercontent.com/115668612/196016951-e6346754-9762-4ca5-a86a-445c9575eeee.png">
 
-_**
+2. _**NetBeans**_
 
+2.1: De la misma manera debemos dirigirnos a la página oficial de NetBeans, en este apartado encontraremos varias opciones de descarga pero vamos a elegir la primera.
+
+<img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 11 09 34 p  m" src="https://user-images.githubusercontent.com/115668612/196017943-b44660b5-6055-4a1f-acb2-27d5713c70c3.png">
+
+2.2: En este apartado se aprecian varios link de descarga que estan dirigidos a diferentes sistemas operativos por lo que debemos elegir el que corresponda, en mi caso voy a entrar en el adecuado para MAC OS.
+
+<img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 11 36 15 p  m" src="https://user-images.githubusercontent.com/115668612/196018374-980bd92d-572e-429d-affd-73a1d3c6f489.png">
+
+2.3: Al hacer esto nuevamente aparecerán varios links, a lo que seleccionaremos el primero que se aprecie, al hacer esto iniciara la descarga correspondiente.
