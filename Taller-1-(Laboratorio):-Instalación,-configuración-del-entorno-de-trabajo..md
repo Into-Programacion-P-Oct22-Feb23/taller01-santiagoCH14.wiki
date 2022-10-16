@@ -30,3 +30,5 @@
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 11 36 15 p  m" src="https://user-images.githubusercontent.com/115668612/196018374-980bd92d-572e-429d-affd-73a1d3c6f489.png">
 
 2.3: Al hacer esto nuevamente aparecerán varios links, a lo que seleccionaremos el primero que se aprecie, al hacer esto iniciara la descarga correspondiente.
+
+<img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 11 43 42 p  m" src="https://user-images.githubusercontent.com/115668612/196018510-d4f66242-e499-49e5-ab3a-76c661eb9a74.png">
