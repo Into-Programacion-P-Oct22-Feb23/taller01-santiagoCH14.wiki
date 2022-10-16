@@ -15,7 +15,7 @@
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 10 43 11 p  m" src="https://user-images.githubusercontent.com/115668612/196016875-8d1909ea-fd60-4aef-b7d7-2bb07e6eaf9a.png">
 
 
-1.4: Como ultimo paso seleccionamos instalar y asi logramos tener esta aplicación en nuestra computadora.
+1.4: Cómo ultimo paso seleccionamos instalar y así logramos tener esta aplicación en nuestra computadora.
 
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 10 46 39 p  m" src="https://user-images.githubusercontent.com/115668612/196016951-e6346754-9762-4ca5-a86a-445c9575eeee.png">
 
@@ -27,7 +27,7 @@
 
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 11 09 34 p  m" src="https://user-images.githubusercontent.com/115668612/196017943-b44660b5-6055-4a1f-acb2-27d5713c70c3.png">
 
-2.2: En este apartado se aprecian varios link de descarga que estan dirigidos a diferentes sistemas operativos por lo que debemos elegir el que corresponda, en mi caso voy a entrar en el adecuado para macOS.
+2.2: En este apartado se aprecian varios link de descarga que están dirigidos a diferentes sistemas operativos por lo que debemos elegir el que corresponda, en mi caso voy a entrar en el adecuado para macOS.
 
 <img width="1440" alt="Captura de Pantalla 2022-10-15 a la(s) 11 36 15 p  m" src="https://user-images.githubusercontent.com/115668612/196018374-980bd92d-572e-429d-affd-73a1d3c6f489.png">
 
@@ -50,5 +50,18 @@
 3.2: Al estar en la página inicial de Python, pasamos el cursor del mouse por el recuadro que dice "Download" y escogemos el sistema operativo que corresponda.
 
 <img width="1440" alt="Captura de Pantalla 2022-10-16 a la(s) 12 13 52 a  m" src="https://user-images.githubusercontent.com/115668612/196019280-5328f08b-cb26-467d-89b3-ecbf130485db.png">
+
+3.3: Al escoger el sistema operativo que tengas, deberas elegir la versión que necesites aunque es recomendable descargar la mas reciente.
+
+<img width="1440" alt="Captura de Pantalla 2022-10-16 a la(s) 12 21 16 a  m" src="https://user-images.githubusercontent.com/115668612/196019481-7412d051-ceb6-4490-8952-b225b00114d5.png">
+
+3.4: En esta parte necesitamos bajar hasta casi llegar al final de la página y ver una tabla con todos los links de descarga para los sistemas operativos correspondientes y así se empieza a descargar.
+ 
+<img width="1440" alt="Captura de Pantalla 2022-10-16 a la(s) 12 29 57 a  m" src="https://user-images.githubusercontent.com/115668612/196019707-96c352d2-2570-415b-ae27-c6d3e6d89980.png">
+
+3.5: Así mismo nos dirigimos al apartado de descargas y así mismo como sucedió con NetBeans debemos aceptar los termino, dar los permisos necesarios y ajustar el destino de la app.
+
+<img width="1440" alt="Captura de Pantalla 2022-10-16 a la(s) 12 39 31 a  m" src="https://user-images.githubusercontent.com/115668612/196020036-bd22f97d-b78e-438b-bc52-4aef0d52e0ca.png">
+
 
 
