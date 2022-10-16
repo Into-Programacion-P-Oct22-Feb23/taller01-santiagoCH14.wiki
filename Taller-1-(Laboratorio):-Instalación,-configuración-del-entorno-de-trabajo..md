@@ -63,6 +63,6 @@
 
 <img width="1440" alt="Captura de Pantalla 2022-10-16 a la(s) 12 39 31 a  m" src="https://user-images.githubusercontent.com/115668612/196020036-bd22f97d-b78e-438b-bc52-4aef0d52e0ca.png">
 
-3.6: Listo ya tienes python.
+3.6: Listo ya tienes Python.
 
 
